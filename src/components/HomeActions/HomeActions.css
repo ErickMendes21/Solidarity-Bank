@@ -1,0 +1,56 @@
+
+.home-actions {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    width: 100%;
+    margin-bottom: 90px;
+}
+
+.home-actions button {
+    height: 61px;
+    width: 315px;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-donate {
+    background-color: #10b981;
+    color: #064e3b;
+    border: none;
+}
+
+.btn-donate:hover {
+    background-color: #059669;
+}
+
+.btn-equipment {
+    background-color: #e3eafa;
+    color: #191d29;
+    border: 1px solid #cbd0d8;
+}
+
+.btn-equipment:hover {
+    background-color: #d6e0f3;
+}
+
+@media (max-width: 768px) {
+    .home-actions {
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 55px;
+    }
+
+    .home-actions button {
+        width: 100%;
+        max-width: 400px;
+    }
+}

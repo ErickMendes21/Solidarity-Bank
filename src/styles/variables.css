@@ -1,0 +1,66 @@
+:root {
+    /* Brand */
+    --color-primary: #10B981;
+    --color-primary-dark: #006C49;
+
+    /* Background */
+    --color-bg: #F9F9FF;
+    --color-bg-input: #F0F3FF;
+    --color-surface: #FFFFFF;
+    --color-surface-secondary: #E2E8F8;
+
+    /* Text */
+    --color-text: #00422B;
+    --color-text-primary: #151C27;
+    --color-text-secondary: #46534F;
+    --color-text-muted: #AFC0B9;
+
+    /* Borders */
+    --color-border: #D5DBE5;
+    --color-border-input: #CCCCCC;
+    --color-divider: #DDD;
+
+    /* States */
+    --color-primary-hover: #0EAA75;
+    --color-primary-active: #0C9667;
+
+    /* Button */
+    --color-primary-button-hover: #0EA574;
+}
+
+[data-theme="dark"] {
+    /* Background */
+    --color-bg: #0F172A;
+    --color-surface: #1E293B;
+    --color-surface-secondary: #1E293B;
+  
+    /* Brand */
+    --color-primary: #10B981;
+    --color-primary-hover: #0EAA75;
+    --color-primary-active: #0C9667;
+
+    --color-primary-light: #6FFBBE;
+    --color-primary-dark: #006C49;
+  
+    /* Text */
+    --color-text-primary: #FFFFFF;
+    --color-text-secondary: #CBD5E1;
+    --color-text-muted: #94A3B8;
+
+    /* Border */
+    --color-border: #2B384C;
+    --color-border-hover: #3B4A61;
+
+    /* Components  */
+    --color-navbar: #1E293B;
+
+    --color-input-bg: #111827;
+    --color-input-border: #3B4A61;
+
+    --color-button-secondary: #1E293B;
+    --color-button-secondary-hover: #27364D;
+
+    /* Icons */
+    --color-icon: #CBD5E1;
+    --color-icon-muted: #94A3B8;
+}

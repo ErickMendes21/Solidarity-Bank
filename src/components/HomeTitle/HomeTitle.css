@@ -1,0 +1,49 @@
+
+.home-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.home-title h1 {
+    font-size: 48px;
+    line-height: 1.08;
+    font-weight: 750;
+    color: #191d29;
+    margin-bottom: 24px;
+}
+
+.home-title h1 span {
+    display: block;
+    color: #087653;
+}
+
+.home-title p {
+    max-width: 780px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555b61;
+    margin-bottom: 58px;
+}
+
+@media (max-width: 768px) {
+    .home-title h1 {
+        font-size: 36px;
+    }
+
+    .home-title p {
+        font-size: 16px;
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 400px) {
+    .home-title h1 {
+        font-size: 29px;
+    }
+
+    .home-title p {
+        font-size: 14px;
+    }
+}
