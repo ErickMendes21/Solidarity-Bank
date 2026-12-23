@@ -1,8 +1,8 @@
-
 import Navbar from "../../components/Navbar/Navbar"
 import HomeActions from "../../components/HomeActions/HomeActions"
 import HomeSearch from "../../components/HomeSearch/HomeSearch"
 import HomeTitle from "../../components/HomeTitle/HomeTitle"
+import Categories from "../../components/Category/Categories"
 import "./Home.css"
 
 export default function Home() {
@@ -20,6 +20,8 @@ export default function Home() {
                         <HomeActions />
 
                         <HomeSearch />
+
+                        <Categories />
 
                     </div>
 

@@ -1,0 +1,52 @@
+.categories-page {
+    width: 100%;
+    /* min-height: 100vh; */
+    padding: 48px 50px;
+    /* background-color: #f9fafb; */
+    background-color: var(--color-bg-category);
+    border-radius: 15px;
+    box-sizing: border-box;
+    margin-top: 100px;
+}
+
+.categories-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 32px;
+}
+
+.categories-header h1 {
+    margin: 0 0 6px;
+
+    font-size: 32px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.categories-header p {
+    margin: 0;
+
+    font-size: 15px;
+    color: #737373;
+}
+
+/* Responsividade */
+@media (max-width: 650px) {
+    .categories-page {
+        padding: 32px 16px;
+    }
+
+    .categories-header {
+        margin-bottom: 24px;
+    }
+
+    .categories-header h1 {
+        font-size: 25px;
+    }
+
+    .categories-header p {
+        font-size: 13px;
+    }
+}

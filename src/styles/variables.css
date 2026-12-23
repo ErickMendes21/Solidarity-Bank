@@ -5,9 +5,10 @@
 
     /* Background */
     --color-bg: #F9F9FF;
-    --color-bg-input: #F0F3FF;
     --color-surface: #FFFFFF;
+    --color-bg-input: #F0F3FF;
     --color-surface-secondary: #E2E8F8;
+    --color-bg-category: #f9fafb;
 
     /* Text */
     --color-text: #00422B;
@@ -17,8 +18,9 @@
 
     /* Borders */
     --color-border: #D5DBE5;
-    --color-border-input: #CCCCCC;
     --color-divider: #DDD;
+    --color-card-border: #e5e7eb;
+    --color-border-input: #CCCCCC;
 
     /* States */
     --color-primary-hover: #0EAA75;
@@ -26,6 +28,12 @@
 
     /* Button */
     --color-primary-button-hover: #0EA574;
+
+    /* Icon */
+    --color-icon-category: #0d806b;
+
+    /* hover */
+    --color-border-card-hover: #0d806b;
 }
 
 [data-theme="dark"] {
