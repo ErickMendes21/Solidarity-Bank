@@ -1,0 +1,38 @@
+.equipments-section {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+
+    padding: 24px 22px;
+    gap: 18px;
+}
+
+.equipments-title {
+    color: #252525;
+
+    font-size: 24px;
+    font-weight: 600;
+
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .equipments-section {
+        padding: 20px 16px;
+    }
+
+    .equipments-title {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 480px) {
+    .equipments-section {
+        padding: 16px 12px;
+    }
+}

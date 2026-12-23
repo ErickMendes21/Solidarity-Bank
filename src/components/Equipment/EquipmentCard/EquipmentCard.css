@@ -1,0 +1,148 @@
+.equipment-card {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+
+    background-color: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.equipment-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE */
+
+.equipment-card_image {
+    position: relative;
+
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    overflow: hidden;
+    background-color: #f3f4f6;
+}
+
+.equipment-card_image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+}
+
+/* STATUS */
+
+.equipment-card_status {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    padding: 4px 9px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.equipment-card_status.disponível {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.equipment-card_status.reservado {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.equipment-card_status.doado {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+/* CONTENT */
+
+.equipment-card_content {
+    display: flex;
+    flex-direction: column;
+
+    padding: 12px;
+    gap: 6px;
+}
+
+.equipment-card_category {
+    color: #438b78;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.equipment-card_title {
+    color: #252525;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    margin: 0;
+}
+
+.equipment-card_location {
+    color: #777;
+
+    font-size: 11px;
+    margin: 0;
+}
+
+/* FOOTER */
+
+.equipment-card_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    margin-top: 8px;
+}
+
+.equipment-card_donor {
+    color: #666;
+    font-size: 11px;
+}
+
+.equipment-card_button {
+    background: none;
+    border: none;
+
+    color: #438b78;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.equipment-card_button:hover {
+    color: #286653;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .equipment-card_content {
+        padding: 10px;
+    }
+
+    .equipment-card_title {
+        font-size: 14px;
+    }
+}

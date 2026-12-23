@@ -1,0 +1,25 @@
+.equipment-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(240px, 1fr)
+    );
+
+    gap: 20px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+@media (max-width: 947px) {
+    .equipment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .equipment-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -3,6 +3,7 @@ import HomeActions from "../../components/HomeActions/HomeActions"
 import HomeSearch from "../../components/HomeSearch/HomeSearch"
 import HomeTitle from "../../components/HomeTitle/HomeTitle"
 import Categories from "../../components/Category/Categories"
+import Equipment from "../../components/Equipment/Equipments"
 import "./Home.css"
 
 export default function Home() {
@@ -22,6 +23,8 @@ export default function Home() {
                         <HomeSearch />
 
                         <Categories />
+
+                        <Equipment />
 
                     </div>
 
