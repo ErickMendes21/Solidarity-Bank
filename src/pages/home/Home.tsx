@@ -4,6 +4,7 @@ import HomeSearch from "../../components/HomeSearch/HomeSearch"
 import HomeTitle from "../../components/HomeTitle/HomeTitle"
 import Categories from "../../components/Category/Categories"
 import Equipment from "../../components/Equipment/Equipments"
+import Footer from "../../components/Footer/Footer"
 import "./Home.css"
 
 export default function Home() {
@@ -26,10 +27,12 @@ export default function Home() {
 
                         <Equipment />
 
+
                     </div>
 
                 </section>
             </main>
+            <Footer />
         </>
     )
 }

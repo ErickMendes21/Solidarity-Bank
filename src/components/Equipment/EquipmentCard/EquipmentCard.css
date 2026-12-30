@@ -54,17 +54,17 @@
     font-weight: 600;
 }
 
-.equipment-card_status.disponível {
+.equipment-card_status.available {
     background-color: #dcfce7;
     color: #15803d;
 }
 
-.equipment-card_status.reservado {
+.equipment-card_status.reserved {
     background-color: #fef3c7;
     color: #b45309;
 }
 
-.equipment-card_status.doado {
+.equipment-card_status.donated {
     background-color: #dbeafe;
     color: #1d4ed8;
 }

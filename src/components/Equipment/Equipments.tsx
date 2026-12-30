@@ -4,7 +4,7 @@ import type { EquipmentType } from "./equipmentType"
 import './Equipments.css'
 
 export default function Equipments() {
-    const [equipments] = useState<EquipmentType[]>([
+    const [equipments] = useState<EquipmentType[]>([ //Dados vão vim do backend
         {
             id: "1",
             title: "Cadeira de Rodas",

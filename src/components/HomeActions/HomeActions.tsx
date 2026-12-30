@@ -1,4 +1,3 @@
-
 import { FaHandHoldingHeart, FaSearch } from 'react-icons/fa'
 import './HomeActions.css'
 
